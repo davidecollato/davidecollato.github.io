@@ -3,9 +3,18 @@
 # `text` accepts Markdown; keep it in double quotes (a ": " inside would break YAML).
 # Items dated in the future get an "Upcoming" badge.
 
+- date: 2027-09-08
+  text: "Co-organizing, with L. Neva (Politecnico di Torino), the minisymposium
+    *Advanced Numerical Methods for PDEs on Complex Domains* at **YIC 2027** in Turin, Italy."
+
 - date: 2027-07-05
   text: "Invited to speak at **ICOSAHOM 2027**, Politecnico di Milano, in the minisymposium
     *High-Order Methods for PDEs: Perspectives from Young Researchers*, organized by F. Credali and G. Teora."
+
+- date: 2027-05-25
+  text: "Co-organizing, with L. Coppolino (Università di Messina), the minisymposium
+    [*Numerical Methods for PDEs and Integral Equations in Engineering Simulations: Perspectives from Young Researchers*](https://m2p2027.cimne.com/event/area/a098ffec-dd13-11f1-95e4-000c29ddfc16)
+    at **M2P 2027** in Terrasini, Italy."
 
 - date: 2027-03-24
   text: "Invited by the organizers to take part in **JOSO 2027** (Journées Ondes Sud-Ouest) at CEA CESTA, Bordeaux, France."
@@ -23,7 +32,7 @@
     [Slides](/files/slides-IMSE-2026.pdf)"
 
 - date: 2026-06-04
-  text: "Talk at **GIMC SIMAI Young 2026** in Pisa on VEM/BEM coupling for 3D acoustic scattering,
+  text: "Invited talk at **GIMC SIMAI Young 2026** in Pisa on VEM/BEM coupling for 3D acoustic scattering,
     in the minisymposium *Advanced FEM Techniques with Engineering Applications*,
     organized by L. Lottici and P. Fisicaro.
     [Slides](/files/slides-gimc-2026.pdf)"

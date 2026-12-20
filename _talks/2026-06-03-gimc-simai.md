@@ -1,7 +1,7 @@
 ---
 title: "VEM/BEM coupling for 3D acoustic scattering problems"
 collection: talks
-type: "Conference talk"
+type: "Invited minisymposium talk"
 permalink: /talks/2026-06-03-gimc-simai
 venue: "GIMC SIMAI Young 2026, Università di Pisa"
 date: 2026-06-04
